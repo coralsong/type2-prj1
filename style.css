@@ -1,0 +1,60 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    background: #ece7df;
+    color: #1f2933;
+    font-family: Arial, sans-serif;
+}
+
+.book-shell {
+    display: grid;
+    gap: 24px;
+    justify-items: center;
+    padding: 32px;
+}
+
+#flipbook {
+    width: 800px;
+    height: 800px;
+}
+
+#flipbook .page,
+#flipbook .turn-page {
+    display: grid;
+    place-items: center;
+    background: #fffaf0;
+    border: 1px solid #d4c7b0;
+    font-size: 28px;
+}
+
+#flipbook .hard {
+    background: #203047;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.book-controls {
+    display: flex;
+    gap: 12px;
+}
+
+.book-controls button {
+    min-width: 110px;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 6px;
+    background: #203047;
+    color: #ffffff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.book-controls button:hover {
+    background: #324862;
+}

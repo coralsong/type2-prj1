@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core 2: Typography, Project 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="book-shell">
+        <div id="flipbook">
+            <div class="hard">My Book</div>
+            <div class="hard"></div>
+            <div><img src="assets/Project 1-1.png" alt="Page 1"></div>
+            <div>Page 2</div>
+            <div>Page 3</div>
+            <div>Page 4</div>
+            <div class="hard"></div>
+            <div class="hard">The End</div>
+        </div>
+
+        <nav class="book-controls" aria-label="Book controls">
+            <button type="button" id="previous-page">Previous</button>
+            <button type="button" id="next-page">Next</button>
+        </nav>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/turn.js/3/turn.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
