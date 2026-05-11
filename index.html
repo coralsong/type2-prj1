@@ -8,22 +8,26 @@
 </head>
 <body>
 
-    <main class="book-shell">
-        <div id="flipbook">
-            <div class="hard">My Book</div>
-            <div class="hard"></div>
-            <div><img src="assets/Project 1-1.png" alt="Page 1"></div>
-            <div>Page 2</div>
-            <div>Page 3</div>
-            <div>Page 4</div>
-            <div class="hard"></div>
-            <div class="hard">The End</div>
-        </div>
+<nav>
+    <h1>Core 2: Typography, Project 1</h1>
+    <h3>Coral Song</h3>
+</nav>
 
-        <nav class="book-controls" aria-label="Book controls">
-            <button type="button" id="previous-page">Previous</button>
-            <button type="button" id="next-page">Next</button>
-        </nav>
+    <main class="book-shell">
+        <div id="flipbook"></div>
+
+        <div class="book-actions">
+            <nav class="book-switcher" aria-label="Choose book">
+                <button type="button" class="is-active" data-book="book1">Book 1</button>
+                <button type="button" data-book="book2">Book 2</button>
+                <button type="button" data-book="book3">Book 3</button>
+            </nav>
+
+            <nav class="book-controls" aria-label="Book controls">
+                <button type="button" id="previous-page">Previous</button>
+                <button type="button" id="next-page">Next</button>
+            </nav>
+        </div>
     </main>
 
     <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
